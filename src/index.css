@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --blue-darkest: #0D1B2A;
+    --blue-sapphire: #1B3A6B;
+    --blue-slate: #3D5A80;
+    --blue-dusty: #6B8CAE;
+    --blue-sky: #A8C5E0;
+    --blue-ice: #CDE1F2;
+    --blue-frost: #E8F1FA;
+    --canvas-ivory: #FAF7F2;
+  }
+
+  /* Custom Crisp Charcoal Arrow Cursor */
+  html, body {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M2 1.5L17.5 13L10.5 14.5L7 21.5L2 1.5Z' fill='%2327272A' stroke='%23FFFFFF' stroke-width='1.5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E") 2 2, default;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #FAF7F2;
+    color: #0D1B2A;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Clickable interactive elements with custom charcoal arrow pointer */
+  a, button, [role="button"], select, label, .cursor-pointer, [type="button"], [type="submit"], [type="reset"] {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M2 1.5L17.5 13L10.5 14.5L7 21.5L2 1.5Z' fill='%2318181B' stroke='%23FFFFFF' stroke-width='1.5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E") 2 2, pointer !important;
+  }
+
+  /* Text inputs and textareas use standard I-beam or charcoal arrow */
+  input[type="text"], input[type="search"], input[type="email"], input[type="password"], input[type="number"], textarea {
+    cursor: text;
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.015em;
+  }
+}
+
+.font-serif-display {
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+}
+
+.font-serif-body {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-style: italic;
+}
+
+.bg-canvas {
+  background-color: #FAF7F2;
+}
+
+.bg-blue-darkest {
+  background-color: #0D1B2A;
+}
+
+.bg-blue-sapphire {
+  background-color: #1B3A6B;
+}
+
+.bg-blue-slate {
+  background-color: #3D5A80;
+}
+
+.bg-blue-dusty {
+  background-color: #6B8CAE;
+}
+
+.bg-blue-sky {
+  background-color: #A8C5E0;
+}
+
+.bg-blue-ice {
+  background-color: #CDE1F2;
+}
+
+.bg-blue-frost {
+  background-color: #E8F1FA;
+}
+
+.text-blue-darkest {
+  color: #0D1B2A;
+}
+
+.text-blue-sapphire {
+  color: #1B3A6B;
+}
+
+.text-blue-slate {
+  color: #3D5A80;
+}
+
+.text-blue-dusty {
+  color: #6B8CAE;
+}
+
+.border-blue-frost {
+  border-color: #E8F1FA;
+}
+
+.border-blue-ice {
+  border-color: #CDE1F2;
+}
+
+.border-blue-dusty {
+  border-color: #6B8CAE;
+}
+
+.bg-checkered {
+  background-image: linear-gradient(45deg, #e5e7eb 25%, transparent 25%),
+    linear-gradient(-45deg, #e5e7eb 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e5e7eb 75%),
+    linear-gradient(-45deg, transparent 75%, #e5e7eb 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+  background-color: #ffffff;
+}
+

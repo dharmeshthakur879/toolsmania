@@ -1,0 +1,7 @@
+{
+  "name": "ToolsMania",
+  "description": "A collection of web utilities for PDF, image, document, video, SEO, text, social media, and AI processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
